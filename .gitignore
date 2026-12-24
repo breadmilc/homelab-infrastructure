@@ -1,0 +1,20 @@
+# Secrets and live configuration
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+wg*.conf
+secrets/
+
+# Backups and data
+*.bak
+*.vma
+*.vma.*
+*.sql
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
